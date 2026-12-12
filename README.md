@@ -14,26 +14,30 @@ IGCSE student (exams in 2027) and indie developer building apps, websites, and s
   </a>
 </p>
 
-### Main project: Easy IGCSE
+### Main projects: ExamDesk and Easy IGCSE
 
-<a href="https://easyigcse.com">
-  <img alt="Easy IGCSE: free IGCSE revision on the web, and an AI study system that works in any AI" src="https://raw.githubusercontent.com/Kirill-Chistov/igcse-revision-kit/main/docs/img/banner.svg" width="100%">
+<h3>
+  <img src="https://easyigcse.com/download/img/mark.svg" width="28" align="top" alt="">
+  Everything for your IGCSEs. In one free app.
+</h3>
+
+<a href="https://easyigcse.com/download/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://easyigcse.com/download/img/shot-questions-dark.webp">
+    <img alt="ExamDesk: past-paper questions sorted by topic, with a box for your answer" src="https://easyigcse.com/download/img/shot-questions.webp" width="100%">
+  </picture>
 </a>
 
 I'm sitting my IGCSEs in 2027, so I'm building the revision tool I wanted and couldn't find.
 
-- **[easyigcse.com](https://easyigcse.com)** — a free revision website: notes cut to the exact specification, diagrams you can spin in 3D, quizzes, exam-style questions with full answers, a 3D practice lab, and a tracker for every specification point. No account, no ads.
-- **[igcse-revision-kit](https://github.com/Kirill-Chistov/igcse-revision-kit)** — the same notes as an AI study system: a folder that turns Claude, ChatGPT, Cursor, Gemini or any other AI into a tutor that knows your spec and exam dates, plans your week and remembers every session.
-- **6 subjects · 164 lessons · 1,709 quiz questions · 1,537 specification points · 109 required practicals in 3D**
-- Biology, Chemistry, Physics and Business (Edexcel International GCSE), Computer Science and Geography (Cambridge IGCSE). More subjects are added as they are written.
+- **[ExamDesk](https://easyigcse.com/download/)**, the app: revision notes, 761 past papers split into 19,000+ questions by topic, a test builder, a mock tracker and AI marking against the mark scheme. Free, Mac and Windows, in beta.
+- **[Easy IGCSE](https://easyigcse.com)**, the website: the quick way to read the notes. 304 lessons for 9 Edexcel and Cambridge courses, with quizzes and a tracker. Free, no account, no ads.
 
-<p>
-  <a href="https://easyigcse.com"><img alt="Open Easy IGCSE" src="https://img.shields.io/badge/Open_the_website-easyigcse.com-5fd3b3?style=flat-square&labelColor=0c1530"></a>
-  <a href="https://github.com/Kirill-Chistov/igcse-revision-kit"><img alt="AI study system" src="https://img.shields.io/badge/AI_study_system-igcse--revision--kit-f0b44c?style=flat-square&labelColor=0c1530"></a>
-</p>
+**[Download ExamDesk](https://easyigcse.com/download/)** · **[Open easyigcse.com](https://easyigcse.com)**
 
 ### Also building
 
+- [igcse-revision-kit](https://github.com/Kirill-Chistov/igcse-revision-kit) — the same notes as an AI study system: a folder that turns Claude, ChatGPT, Cursor, Gemini or any other AI into a tutor that knows your specification and exam dates
 - [VibeMenu](https://github.com/Kirill-Chistov/VibeMenu) — a local macOS power-and-attention layer for AI coding agents
 - [SideQuests](https://sidequest-irl.vercel.app) — real-world challenges, spontaneous experiences, and ways to meet people outside your usual routine
 - More apps, websites, and experiments are on the way
@@ -49,7 +53,8 @@ I'm sitting my IGCSEs in 2027, so I'm building the revision tool I wanted and co
 
 | Project | What it is |
 | --- | --- |
-| [Easy IGCSE](https://easyigcse.com) | Free IGCSE revision website: notes, 3D diagrams, quizzes, exam questions, practice lab, tracker |
-| [igcse-revision-kit](https://github.com/Kirill-Chistov/igcse-revision-kit) | The AI study system behind it: turns any AI into a tutor for your exact IGCSE specification |
+| [ExamDesk](https://easyigcse.com/download/) | Free IGCSE revision app for Mac and Windows: notes, past-paper questions by topic, tests, tracker, AI marking |
+| [Easy IGCSE](https://easyigcse.com) | Free IGCSE revision website: notes for every specification point, quizzes, tracker |
+| [igcse-revision-kit](https://github.com/Kirill-Chistov/igcse-revision-kit) | An AI study system: turns any AI into a tutor for your exact IGCSE specification |
 | [VibeMenu](https://github.com/Kirill-Chistov/VibeMenu) | Keeps your Mac awake while supported AI coding agents work, then releases it when they finish |
 | [SideQuests](https://sidequest-irl.vercel.app) | Real-life challenges, spontaneous experiences, and unexpected social connections |
